@@ -1,4 +1,4 @@
-# USEGE
+# USAGE
 
 <p align="center">
 	<a name="top" href="#home"><img src="./home.png">
